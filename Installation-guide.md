@@ -13,9 +13,13 @@ In both cases, a separate repository must be created on the running server using
 See the corresponding [rdf4j console documentation](https://rdf4j.org/documentation/tools/console/) or [Halyard console documentation](https://merck.github.io/Halyard/tools.html#rdf4j-console) for more details.
 
 ## Local Client Applications
-The client applications are written in Java and are controlled via a command-line interface (see the User guide for invocation details). The executable JAR archives are provided as a part of the TimelineAnalyzer release (see [Releases](https://github.com/nesfit/timeline-analyzer/releases)) or they may be built from source using Maven.
+The client applications are written in Java and are controlled via a command-line interface (see the [[User guide|User-guide]] for invocation details). The executable JAR archives are provided as a part of the TimelineAnalyzer release (see [Releases](https://github.com/nesfit/timeline-analyzer/releases)) or they may be built from source using Maven.
 
 The client applications require the Java 8 Runtime Environment or higher for running. The Java Development Kit and Maven are required for building from source.
+
+### Installing the Pre-Built Applications
+
+Download the `ClientApps.zip` archive from [Releases](https://github.com/nesfit/timeline-analyzer/releases) and unzip it. It contains the runnable JAR archives that may be used as described in the [[User guide|User-guide]].
 
 ### Building the Client Applications
 
