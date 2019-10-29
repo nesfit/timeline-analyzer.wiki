@@ -19,7 +19,7 @@ The client applications require the Java 8 Runtime Environment or higher for run
 
 ### Building the Client Applications
 
-The client applications may be build using maven:
+As a prerequisite the [sqljet](https://github.com/radkovo/sqljet) third-party library must be built according to its build instructions. Then, the client applications may be build using maven:
 - Clone the complete [GitHub repository](https://github.com/nesfit/timeline-analyzer).
 - Execute `mvn clean package`. In the root of the repository.
 
