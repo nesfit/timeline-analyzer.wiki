@@ -17,7 +17,7 @@ See the corresponding [rdf4j console documentation](https://rdf4j.org/documentat
 ## Local Client Applications
 The client applications are written in Java and are controlled via a command-line interface (see the [[User guide|User-guide]] for invocation details). The executable JAR archives are provided as a part of the TimelineAnalyzer release (see [Releases](https://github.com/nesfit/timeline-analyzer/releases)) or they may be built from source using Maven.
 
-The client applications require the Java 8 Runtime Environment or higher for running. The Java Development Kit and Maven are required for building from source.
+The client applications require the Java 8 Runtime Environment or higher for running. The Java Development Kit and Maven are required for building from source. Building from sources is tested in Linux environment.
 
 ### Installing the Pre-Built Applications
 
@@ -25,9 +25,10 @@ Download the `ClientApps.zip` archive from [Releases](https://github.com/nesfit/
 
 ### Building the Client Applications
 
-As a prerequisite the [sqljet](https://github.com/radkovo/sqljet) third-party library must be built according to its build instructions. Then, the client applications may be build using maven:
+The client applications may be build using maven:
 - Clone the complete [GitHub repository](https://github.com/nesfit/timeline-analyzer).
-- Execute `mvn clean package`. In the root of the repository.
+- In the root of the repository, install local libraries by running `cd misc; ./install.sh`
+- Execute `mvn clean package` in the root of the repository.
 
 After the build completion, the resulting executable JAR files will be available in `timeline-analyzer-fb/target`, `timeline-analyzer-twitter/target` and `timeline-analyzer-local/target`.
 
