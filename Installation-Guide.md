@@ -43,7 +43,7 @@ The easiest way is to deploy the pre-build WAR package on the same application s
 
 The application should be available at `<server-url>/ta` (e.g. `http://localhost:8080/ta`).
 
-The pre-built application is configured to connect the rdf4j endpoint at `http://localhost:8080/rdf4j-server` with the repository name `ta`.
+The pre-built application is configured to connect the rdf4j endpoint at `<server-url>/rdf4j-server` where `<server-url>` is the URL of the server where the application is deployed. The default repository name is `ta`.
 
 ### Building the Web Application from Sources
 For building the application, [Angular CLI](https://angular.io/guide/setup-local) tool must be properly set up in your system. Then, the application may be built in two ways:
@@ -54,4 +54,4 @@ For building the application, [Angular CLI](https://angular.io/guide/setup-local
 In both cases the build static application is available in `timeline-analyzer/timeline-client-angular/dist` and it may be deployed to any web server to the `/ta` folder.
 
 ### Endpoint Configuration
-The endpoint configuration can be found in `timeline-client-angular/src/app/config/config.ts`.
+The endpoint configuration can be found in `timeline-client-angular/src/app/config/config.ts`. It defines the endpoint URL and the repository name for obtaining the event data.
