@@ -57,3 +57,7 @@ In both cases the build static application is available in `timeline-analyzer/ti
 
 ### Endpoint Configuration
 The endpoint configuration can be found in `timeline-client-angular/src/app/config/config.ts`. It defines the endpoint URL and the repository name for obtaining the event data.
+
+## Acknowledgements
+
+*This work was supported by the Ministry of the Interior of the Czech Republic as a part of the project Integrated platform for analysis of digital data from security incidents VI20172020062.*
