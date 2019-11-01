@@ -31,3 +31,26 @@ Alternatively, the configuration options may be specified in the command line us
 java -Drepo.url=http://localhost:8080/rdf4j-server/repositories/ta -jar DecodeProperties.jar /home/test
 ```
 
+### Facebook Downloader
+The Facebook downloader extracts the public posts from a Facebook profile and stores the corresponding events to the configured RDF repository. The tool is executed as follows:
+
+```bash
+java -jar DownloadFB.jar <username> [<username> ...]
+```
+where *<username>* is a Facebook user name.
+
+### Twitter Downloader
+The Twitter downloader extracts the posts from a Twitter profile and stores the corresponding events to the configured RDF repository. The tool is executed as follows:
+
+```bash
+java -jar DownloadTwitter.jar <username> [<username> ...]
+```
+where *<username>* is a Twitter user name without the leading @.
+
+### Browser Profile Decoder
+The browser profile decoder extracts the posts from locally stored browser profiles (such as Firefox browser profiles) and stores the corresponding events to the configured RDF repository. The tool is executed as follows:
+
+```bash
+java -jar DecodeProfiles.jar <homedir> [<homedir> ...]
+```
+where *<homedir>* is a path to a user home directory (e.g. /home/john).
