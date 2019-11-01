@@ -26,6 +26,7 @@ Download the `ClientApps.zip` archive from [Releases](https://github.com/nesfit/
 ### Building the Client Applications
 
 The client applications may be build using maven:
+
 - Clone the complete [GitHub repository](https://github.com/nesfit/timeline-analyzer).
 - In the root of the repository, install local libraries by running `cd misc; ./install.sh`
 - Execute `mvn clean package` in the root of the repository.
@@ -38,6 +39,7 @@ The web client is implemented in TypeScript and Angular. It directly connects th
 
 ### Using a Pre-built Application Package
 The easiest way is to deploy the pre-build WAR package on the same application server that is used for running the RDF4J server:
+
 1. Download the `ta.war` package from [releases](https://github.com/nesfit/timeline-analyzer/releases)
 2. Deploy the package on your application server (the same way as the rdf4j-server package was deployed).
 
