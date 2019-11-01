@@ -64,3 +64,15 @@ The main timeline view allows to choose the desired event sources such as Twitte
 ![timeline screenshot](img/timelines.png)
 
 After clicking any event in the timeline, event details are displayed below the timeline including the referenced resources such as local files and web URLs.
+
+### Files View
+The *Files* view allows to search for local resources referenced in the events. The file may be filtered by their names and paths (even partial). Once a file is clicked, a list of related events is displayed below. By clicking the *Show in timeline* link, the event is shown in the Timeline view. This allows the user to investigate the context of the event (e.g. the related events in the given time).
+
+The screenshot below shows that a PNG file has been discovered and a corresponding download event was found:
+
+![files screenshot](img/files.png)
+
+### Resources View
+The *Resources* view is used to search for web resources by their URL. The functionality and the way of use is analogical to Files.
+
+![files screenshot](img/files.png)
