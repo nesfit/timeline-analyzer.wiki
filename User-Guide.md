@@ -54,3 +54,11 @@ The browser profile decoder extracts the posts from locally stored browser profi
 java -jar DecodeProfiles.jar <homedir> [<homedir> ...]
 ```
 where *<homedir>* is a path to a user home directory (e.g. /home/john).
+
+## Web Client Application
+The web client is accessible with any web browser by entering its configured URL as described in the [[Installation Guide|Installation-Guide]]. It connects the RDF repository and provides a main view for browsing the whole timeline contained in the repository and two additional views for examining the individual local files and web URLs referenced in the events.
+
+### Timeline View
+The main timeline view allows to choose the desired event sources such as Twitter profiles, Facebook profiles or local browser profiles to be examined and the desired time span. The events are displayed on an interactive graphical time line as shown below:
+
+After clicking any event in the timeline, event details are displayed below the timeline including the referenced resources such as local files and web URLs.
