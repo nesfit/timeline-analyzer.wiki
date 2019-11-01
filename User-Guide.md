@@ -61,6 +61,6 @@ The web client is accessible with any web browser by entering its configured URL
 ### Timeline View
 The main timeline view allows to choose the desired event sources such as Twitter profiles, Facebook profiles or local browser profiles to be examined and the desired time span. The events are displayed on an interactive graphical time line as shown below:
 
-![timeline screenshot](img/timeline.png)
+![timeline screenshot](img/timelines.png)
 
 After clicking any event in the timeline, event details are displayed below the timeline including the referenced resources such as local files and web URLs.
