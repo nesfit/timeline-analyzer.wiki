@@ -76,3 +76,7 @@ The screenshot below shows that a PNG file has been discovered and a correspondi
 The *Resources* view is used to search for web resources by their URL. The functionality and the way of use is analogical to Files.
 
 ![files screenshot](img/files.png)
+
+## Acknowledgements
+
+*This work was supported by the Ministry of the Interior of the Czech Republic as a part of the project Integrated platform for analysis of digital data from security incidents VI20172020062.*
